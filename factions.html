@@ -18,10 +18,11 @@ input,select,textarea{width:100%;font:15px Georgia,serif;padding:7px;border:1px 
 function ld(f){if(C)return f();fetch(U+'api/search.json').then(r=>r.json()).then(c=>{C=c;f()})}
 function esc2(t){return t.replace(/[<>&]/g,'')}
 function norm(t){return t.toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/ +/g,' ').trim()}
-function sc(x,q){var n=norm(x[0]),c=(x[2]||'').toLowerCase(),k=x[3]=='k';if(!k&&n.indexOf(q)==0)return 5;if(k&&c==q)return 9;if(k&&n.indexOf(q)==0)return 8;if(c==q)return 6;if(c.indexOf(q)==0)return 4;var w=q.split(' '),ok=true;for(var i=0;i<w.length;i++)if(n.indexOf(w[i])<0)ok=false;if(ok)return k?7:3;if(n.indexOf(q)>0)return 2;return 0}
+function sc(x,q){var n=norm(x[0]),c=(x[2]||'').toLowerCase(),k=x[3]=='k',y=x[3]=='s';if(y)return n.indexOf(q)==0?5:(n.indexOf(q)>0?2:0);if(!k&&n.indexOf(q)==0)return 5;if(k&&c==q)return 9;if(k&&n.indexOf(q)==0)return 8;if(c==q)return 6;if(c.indexOf(q)==0)return 4;var w=q.split(' '),ok=true;for(var i=0;i<w.length;i++)if(n.indexOf(w[i])<0)ok=false;if(ok)return k?7:3;if(n.indexOf(q)>0)return 2;return 0}
 function sug(){var q=norm(document.getElementById('q').value),d=document.getElementById('dd');if(!q){d.style.display='none';return}
 ld(function(){var r=[];for(var i=0;i<C.length;i++){var s=sc(C[i],q);if(s)r.push([s,C[i]])}r.sort(function(a,b){return b[0]-a[0]});r=r.slice(0,10).map(function(x){return x[1]});sel=-1;
-var co=r.filter(function(x){return x[3]=='k'}),ch=r.filter(function(x){return x[3]!='k'}),h='';
+var co=r.filter(function(x){return x[3]=='k'}),sy=r.filter(function(x){return x[3]=='s'}),ch=r.filter(function(x){return x[3]!='k'&&x[3]!='s'}),h='';
+if(sy.length)h+='<div class=h>SYSTEMS</div>'+sy.map(function(x){return '<a href="'+U+'sys/'+x[1]+'.html">'+esc2(x[0])+'</a>'}).join('');
 if(co.length)h+='<div class=h>CORPORATIONS</div>'+co.map(function(x){return '<a href="'+U+'corp/'+x[1]+'.html">'+esc2(x[0])+' <small>['+esc2(x[1])+']</small></a>'}).join('');
 if(ch.length)h+='<div class=h>CHARACTERS</div>'+ch.map(function(x){return '<a href="'+U+'c/'+x[1]+'.html">'+esc2(x[0])+(x[2]?' <small>['+esc2(x[2])+']</small>':'')+'</a>'}).join('');
 d.innerHTML=h||'<div class=h>no match</div>';d.style.display='block'})}
