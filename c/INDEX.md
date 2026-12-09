@@ -2,7 +2,7 @@
 > What is in the Tools\pod\killboard\site_public\c folder.
 
 <!-- AUTO LIST BELOW -->
-## Files (19349)
+## Files (19351)
 - 000879643f8e56059852ed87-7cb17f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>000879643f8e56059852ed87</title><style>*{box-sizing:border-box}body{margi
 - 000a779a9d0110d384ff90b3-22dd36.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>000a779a9d0110d384ff90b3</title><style>*{box-sizing:border-box}body{margi
 - 0036fc60a979e51744ff278b-753bdc.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>0036fc60a979e51744ff278b</title><style>*{box-sizing:border-box}body{margi
@@ -4542,7 +4542,7 @@
 - fadedone_420v-266c5b.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>fadedone_420v</title><style>*{box-sizing:border-box}body{margin:0;color:#
 - fadedone_420x-0d0fc4.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>fadedone_420x</title><style>*{box-sizing:border-box}body{margin:0;color:#
 - fadedone_420xx-f83661.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>fadedone_420xx</title><style>*{box-sizing:border-box}body{margin:0;color:
-- fadedone_420z-324bba.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>fadedone_420z</title><style>*{box-sizing:border-box}body{margin:0;color:#
+- fadedone_420z-324bba.html : 
 - fadedone_421-2b305e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>fadedone_421</title><style>*{box-sizing:border-box}body{margin:0;color:#c
 - fadedone_42a-67f9c8.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>fadedone_42a</title><style>*{box-sizing:border-box}body{margin:0;color:#c
 - fadedone_7x9z-eef655.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>fadedone_7x9z</title><style>*{box-sizing:border-box}body{margin:0;color:#
@@ -10884,6 +10884,7 @@
 - NPC_Aperture-bc87da.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>NPC Aperture</title><style>*{box-sizing:border-box}body{margin:0;color:#c
 - NPC_Apex_Heraldry-044f02.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>NPC Apex Heraldry</title><style>*{box-sizing:border-box}body{margin:0;col
 - NPC_Apex_Protocol-2a4c50.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>NPC Apex Protocol</title><style>*{box-sizing:border-box}body{margin:0;col
+- NPC_Arcane_Blight-511292.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>NPC Arcane Blight</title><style>*{box-sizing:border-box}body{margin:0;col
 - NPC_Archon_Mera-6da822.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>NPC Archon Mera</title><style>*{box-sizing:border-box}body{margin:0;color
 - NPC_Aristocrat_s_Fang-14cdf0.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>NPC Aristocrat&#x27;s Fang</title><style>*{box-sizing:border-box}body{mar
 - NPC_Ascendant-ce6a01.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>NPC Ascendant</title><style>*{box-sizing:border-box}body{margin:0;color:#
@@ -11242,6 +11243,7 @@
 - NPC_Sentinel-Prime-e4685f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>NPC Sentinel-Prime</title><style>*{box-sizing:border-box}body{margin:0;co
 - NPC_Sever-7c54d9.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>NPC Sever</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - NPC_Severance-8e9fc9.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>NPC Severance</title><style>*{box-sizing:border-box}body{margin:0;color:#
+- NPC_Shadow_Requiem-f3804f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>NPC Shadow Requiem</title><style>*{box-sizing:border-box}body{margin:0;co
 - NPC_Shadowline-e82126.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>NPC Shadowline</title><style>*{box-sizing:border-box}body{margin:0;color:
 - NPC_Shatter-f3c2da.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>NPC Shatter</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
 - NPC_Shear-856faa.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>NPC Shear</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8

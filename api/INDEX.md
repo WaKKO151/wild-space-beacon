@@ -3,6 +3,6 @@
 
 <!-- AUTO LIST BELOW -->
 ## Files (3)
-- chars.json : {"Lyra_StarSeeker": "Lyra_StarSeeker-d6dfdd", "TEBOT_185": "TEBOT_185-4c3981", "MimicEcho": "MimicEcho-1ccb3f", "GSV Valiant": "GSV_Valiant-3069dd", "Misi12": "Misi12-9d0035", "meo
-- kills.json : [{"t": 1796803502.0, "v": "NPC Shadow Requiem", "k": "Combat Drone 035", "sys": "Ross 248", "sid": "ross_248", "cause": "pirate", "npc": true, "role": "raider"}, {"t": 1796803393.0
-- search.json : [["000879643f8e56059852ed87", "000879643f8e56059852ed87-7cb17f", "", "c"], ["000a779a9d0110d384ff90b3", "000a779a9d0110d384ff90b3-22dd36", "HIVE", "c"], ["0036fc60a979e51744ff278b"
+- chars.json : {"SDBOT_0445": "SDBOT_0445-87c22d", "Razor-478": "Razor-478-a5648d", "Kestrel Lumen 27": "Kestrel_Lumen_27-227b34", "TSBOT_014": "TSBOT_014-44a1a0", "TEBOT_010": "TEBOT_010-66f61c"
+- kills.json : [{"t": 1796812554.0, "v": "Wexler TDU-2B", "k": "Radiation", "sys": "Old Clock", "sid": "old_clock", "cause": "hazard", "npc": false}, {"t": 1796812373.0, "v": "Wartok Scrapjaw", "
+- search.json : [["000879643f8e56059852ed87", "000879643f8e56059852ed87-7cb17f", ""], ["000a779a9d0110d384ff90b3", "000a779a9d0110d384ff90b3-22dd36", "HIVE"], ["0036fc60a979e51744ff278b", "0036fc6
