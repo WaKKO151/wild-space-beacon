@@ -2,7 +2,7 @@
 > What is in the Tools\pod\killboard\site_public\sys folder.
 
 <!-- AUTO LIST BELOW -->
-## Files (391)
+## Files (395)
 - 55_Cancri-4a50d3.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>55 Cancri</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - 61_Cygni-bb8dfa.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>61 Cygni</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - 70_Ophiuchi-ba868e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>70 Ophiuchi</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
@@ -109,6 +109,7 @@
 - Enif-45aef8.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Enif</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - Epsilon_Eridani-5b41fe.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Epsilon Eridani</title><style>*{box-sizing:border-box}body{margin:0;color
 - Errai-23877e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Errai</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
+- Etamin-4c784c.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Etamin</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Fafnir-82d134.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Fafnir</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Fang-498ac8.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Fang</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - Farpoint-047ea2.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Farpoint</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
@@ -210,6 +211,7 @@
 - Jabbah-27b5fa.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Jabbah</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Jadecove-100b75.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Jadecove</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Jishui-7f7f66.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Jishui</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
+- Kapteyn_5-d7667a.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Kapteyn 5</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - Keelbreak-5e2aab.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Keelbreak</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - Kepler-442-8992b3.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Kepler-442</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Kepler-62-2dfbd5.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Kepler-62</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
@@ -343,7 +345,9 @@
 - Talitha-c2cdb4.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Talitha</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Tanglewood-c0bc17.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Tanglewood</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Tarf-e264bd.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Tarf</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
+- Tau_Bootis-657567.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Tau Bootis</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Tau_Ceti-e80ebc.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Tau Ceti</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
+- Taygeta-0e74c5.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Taygeta</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Tegmine-09e261.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Tegmine</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Thabit-e18132.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Thabit</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - The_Anvil-567fb9.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>The Anvil</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
