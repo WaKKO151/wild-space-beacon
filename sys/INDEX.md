@@ -2,7 +2,7 @@
 > What is in the Tools\pod\killboard\site_public\sys folder.
 
 <!-- AUTO LIST BELOW -->
-## Files (395)
+## Files (398)
 - 55_Cancri-4a50d3.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>55 Cancri</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - 61_Cygni-bb8dfa.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>61 Cygni</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - 70_Ophiuchi-ba868e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>70 Ophiuchi</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
@@ -277,6 +277,7 @@
 - Phecda-fc902f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Phecda</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Pherkad-33bbeb.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Pherkad</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Pipirima-b68d73.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Pipirima</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
+- Pollux-cff421.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Pollux</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Porrima-604d99.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Porrima</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Praecipua-2cbb55.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Praecipua</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - Procyon-d67cfd.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Procyon</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
@@ -315,6 +316,7 @@
 - Sargas-91116c.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Sargas</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Sarin-6d5b1f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Sarin</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Sceptrum-5991bd.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Sceptrum</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
+- Scheat-653e5a.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Scheat</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Schedar-c067f6.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Schedar</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Segin-ebb5c2.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Segin</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Seginus-95438a.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Seginus</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
@@ -394,6 +396,7 @@
 - Yildun-897266.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Yildun</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Zaniah-477602.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Zaniah</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Zenithfall-1b1af8.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Zenithfall</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
+- Zibal-e006a8.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Zibal</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Zosma-536e4c.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Zosma</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Zubenelgenubi-fb4b26.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Zubenelgenubi</title><style>*{box-sizing:border-box}body{margin:0;color:#
 - Zubenelhakrabi-8f5bc5.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Zubenelhakrabi</title><style>*{box-sizing:border-box}body{margin:0;color:
