@@ -2,7 +2,7 @@
 > What is in the Tools\pod\killboard\site_public\sys folder.
 
 <!-- AUTO LIST BELOW -->
-## Files (398)
+## Files (402)
 - 55_Cancri-4a50d3.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>55 Cancri</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - 61_Cygni-bb8dfa.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>61 Cygni</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - 70_Ophiuchi-ba868e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>70 Ophiuchi</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
@@ -75,6 +75,7 @@
 - Brachium-21f845.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Brachium</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Breckenridge-24980f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Breckenridge</title><style>*{box-sizing:border-box}body{margin:0;color:#c
 - Brightfall-9e0d5c.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Brightfall</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
+- Canopus-5d468a.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Canopus</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Capella-bc1fe8.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Capella</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Caph-3f5549.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Caph</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - Cargo_Lanes-ab9425.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Cargo Lanes</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
@@ -96,6 +97,7 @@
 - Deneb-f5141a.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Deneb</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Denebola-a31376.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Denebola</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Dheneb-1a4ae7.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Dheneb</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
+- Diadem-fa0a71.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Diadem</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Diphda-29b818.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Diphda</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Driftwood-4c281c.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Driftwood</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - Dschubba-86cbd1.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Dschubba</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
@@ -157,6 +159,7 @@
 - GSC-0022-b458b1.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0022</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0023-ce76c2.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0023</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0024-26a60f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0024</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
+- GSC-0025-350d31.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0025</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0026-1fd31e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0026</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0028-17304f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0028</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0029-d31fe5.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0029</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
@@ -331,6 +334,7 @@
 - Skyreach-124427.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Skyreach</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Sol-9a60d9.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Sol</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fon
 - Spica-fbadcf.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Spica</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
+- Spindown-c02fa3.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Spindown</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Springdale-f44976.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Springdale</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Stillwater-b2b550.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Stillwater</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Stonecrest-1ae867.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Stonecrest</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
