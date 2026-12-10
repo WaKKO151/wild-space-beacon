@@ -2,7 +2,7 @@
 > What is in the Tools\pod\killboard\site_public\sys folder.
 
 <!-- AUTO LIST BELOW -->
-## Files (402)
+## Files (404)
 - 55_Cancri-4a50d3.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>55 Cancri</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - 61_Cygni-bb8dfa.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>61 Cygni</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - 70_Ophiuchi-ba868e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>70 Ophiuchi</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
@@ -23,6 +23,7 @@
 - Alfirk-a1e118.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Alfirk</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Algieba-2bd522.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Algieba</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Algol-5596ec.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Algol</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
+- Algorab-155268.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Algorab</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Alhena-eb67ba.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Alhena</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Alioth-b32cc9.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Alioth</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Alkaid-9dd7cd.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Alkaid</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
@@ -90,6 +91,7 @@
 - Cocibolca-ea302f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Cocibolca</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - Coldwater-f751cb.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Coldwater</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - Coppervale-f6d2ac.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Coppervale</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
+- Crosshaven-826797.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Crosshaven</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Dabih-c320f8.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Dabih</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Dawnbreak-3eabde.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Dawnbreak</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - Daybreak-39e48c.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Daybreak</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c

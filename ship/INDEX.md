@@ -2,7 +2,7 @@
 > What is in the Tools\pod\killboard\site_public\ship folder.
 
 <!-- AUTO LIST BELOW -->
-## Files (385)
+## Files (391)
 - absence.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Absence</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - absolute_entropy.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Absolute Entropy</title><style>*{box-sizing:border-box}body{margin:0;colo
 - absolute_zero.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Absolute Zero</title><style>*{box-sizing:border-box}body{margin:0;color:#
@@ -36,6 +36,7 @@
 - bad_idea.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Bad Idea</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - bad_influence.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Bad Influence</title><style>*{box-sizing:border-box}body{margin:0;color:#
 - baling_wire.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Baling Wire</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
+- barrier_to_entry.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Barrier to Entry</title><style>*{box-sizing:border-box}body{margin:0;colo
 - bastille.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Bastille</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - beachhead.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Beachhead</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - bedrock.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Bedrock</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
@@ -104,9 +105,11 @@
 - dosimetry.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Dosimetry</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - dualism.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Dualism</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - duct_tape_special.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Duct Tape Special</title><style>*{box-sizing:border-box}body{margin:0;col
+- due_diligence.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Due Diligence</title><style>*{box-sizing:border-box}body{margin:0;color:#
 - dust_devil.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Dust Devil</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - eigenstate.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Eigenstate</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - eldorado.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Eldorado</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
+- elimination.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Elimination</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
 - emanation.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Emanation</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - eminent_domain.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Eminent Domain</title><style>*{box-sizing:border-box}body{margin:0;color:
 - empirica.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Empirica</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
@@ -215,6 +218,7 @@
 - marauder.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Marauder</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - margin.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Margin</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - margin_call.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Margin Call</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
+- mattock.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Mattock</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - maul.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Maul</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - membrane.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Membrane</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - meridian_freighter.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Meridian Freighter</title><style>*{box-sizing:border-box}body{margin:0;co
@@ -288,6 +292,7 @@
 - principia.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Principia</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - privateer.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Privateer</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - probable_cause.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Probable Cause</title><style>*{box-sizing:border-box}body{margin:0;color:
+- prolepsis.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Prolepsis</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - promenade.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Promenade</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - prospect.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Prospect</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - prospectus.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Prospectus</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
@@ -380,6 +385,7 @@
 - warrant.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Warrant</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - warranty.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Warranty</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - warranty_void.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Warranty Void</title><style>*{box-sizing:border-box}body{margin:0;color:#
+- watch_your_step.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Watch Your Step</title><style>*{box-sizing:border-box}body{margin:0;color
 - watchkeeper.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Watchkeeper</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
 - waystation.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Waystation</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - whetstone.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Whetstone</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
