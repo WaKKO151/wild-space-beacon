@@ -2,7 +2,7 @@
 > What is in the Tools\pod\killboard\site_public\sys folder.
 
 <!-- AUTO LIST BELOW -->
-## Files (404)
+## Files (407)
 - 55_Cancri-4a50d3.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>55 Cancri</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - 61_Cygni-bb8dfa.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>61 Cygni</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - 70_Ophiuchi-ba868e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>70 Ophiuchi</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
@@ -103,6 +103,7 @@
 - Diphda-29b818.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Diphda</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Driftwood-4c281c.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Driftwood</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - Dschubba-86cbd1.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Dschubba</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
+- Dubhe-b2126f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Dubhe</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Duskmere-3baf4a.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Duskmere</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Dustfall-81a99e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Dustfall</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Dusthaven-bec6e9.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Dusthaven</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
@@ -150,6 +151,7 @@
 - GSC-0003-ef8873.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0003</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0007-d78c1d.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0007</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0008-9401d0.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0008</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
+- GSC-0009-30c06b.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0009</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0010-ee2dd6.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0010</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0011-f7d5f6.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0011</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0012-b29e9e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0012</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
@@ -333,6 +335,7 @@
 - Silvermark-cb0632.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Silvermark</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Silverpine-6b4c7d.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Silverpine</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Situla-ca6bf5.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Situla</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
+- Skat-024c9d.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Skat</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - Skyreach-124427.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Skyreach</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Sol-9a60d9.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Sol</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fon
 - Spica-fbadcf.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Spica</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
