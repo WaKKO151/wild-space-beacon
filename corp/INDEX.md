@@ -2,12 +2,13 @@
 > What is in the Tools\pod\killboard\site_public\corp folder.
 
 <!-- AUTO LIST BELOW -->
-## Files (52)
+## Files (55)
 - 3333.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>3333</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - ABYS.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>ABYS</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - AELT.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>AELT</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - AFAC.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>AFAC</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - ALPH.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>ALPH</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
+- BEIN.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>BEIN</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - BLCK.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>BLCK</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - BUSY.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>BUSY</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - CLTV.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>CLTV</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
@@ -36,11 +37,13 @@
 - OCPR.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OCPR</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - OLSV.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>OLSV</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - PEPE.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>PEPE</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
+- PLGT.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>PLGT</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - PRME.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>PRME</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - PSF2.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>PSF2</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - RCAO.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>RCAO</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - ROCK.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>ROCK</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - SCAR.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>SCAR</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
+- SCRG.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>SCRG</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - SGC..html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>SGC.</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - SIST.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>SIST</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - SLBD.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>SLBD</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo

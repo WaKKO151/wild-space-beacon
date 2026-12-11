@@ -2,13 +2,14 @@
 > What is in the Tools\pod\killboard\site_public\sys folder.
 
 <!-- AUTO LIST BELOW -->
-## Files (409)
+## Files (429)
 - 55_Cancri-4a50d3.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>55 Cancri</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - 61_Cygni-bb8dfa.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>61 Cygni</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - 70_Ophiuchi-ba868e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>70 Ophiuchi</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
 - Acamar-dad4e9.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Acamar</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Achernar-8927e9.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Achernar</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Achird-16e322.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Achird</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
+- Acrab-bda2d3.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Acrab</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Acrux-c09796.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Acrux</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Acubens-1ea8b0.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Acubens</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Adhafera-1b3d6b.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Adhafera</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
@@ -34,6 +35,7 @@
 - Alniyat-74b609.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Alniyat</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Alpha_Centauri-694bef.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Alpha Centauri</title><style>*{box-sizing:border-box}body{margin:0;color:
 - Alphecca-7847ec.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Alphecca</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
+- Alrakis-620ae9.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Alrakis</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Alrescha-0030cf.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Alrescha</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Alsciaukat-0c0b5e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Alsciaukat</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Alsephina-560a6d.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Alsephina</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
@@ -76,6 +78,7 @@
 - Brachium-21f845.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Brachium</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Breckenridge-24980f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Breckenridge</title><style>*{box-sizing:border-box}body{margin:0;color:#c
 - Brightfall-9e0d5c.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Brightfall</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
+- Bunda-58519a.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Bunda</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Canopus-5d468a.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Canopus</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Capella-bc1fe8.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Capella</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Caph-3f5549.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Caph</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
@@ -85,6 +88,7 @@
 - Cedarhold-07ab36.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Cedarhold</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - Celaeno-36544e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Celaeno</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Cervantes-f6ba2d.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Cervantes</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
+- Chalawan-935132.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Chalawan</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Chertan-d9eb44.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Chertan</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Clearwater-05d374.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Clearwater</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Cloverfield-ffdea2.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Cloverfield</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
@@ -92,6 +96,7 @@
 - Coldwater-f751cb.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Coldwater</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - Coppervale-f6d2ac.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Coppervale</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Crosshaven-826797.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Crosshaven</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
+- Crushing_Core-a89c4b.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Crushing Core</title><style>*{box-sizing:border-box}body{margin:0;color:#
 - Dabih-c320f8.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Dabih</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Dawnbreak-3eabde.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Dawnbreak</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - Daybreak-39e48c.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Daybreak</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
@@ -115,6 +120,7 @@
 - Epsilon_Eridani-5b41fe.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Epsilon Eridani</title><style>*{box-sizing:border-box}body{margin:0;color
 - Errai-23877e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Errai</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Etamin-4c784c.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Etamin</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
+- Factory_Belt-87206b.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Factory Belt</title><style>*{box-sizing:border-box}body{margin:0;color:#c
 - Fafnir-82d134.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Fafnir</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Fang-498ac8.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Fang</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - Farpoint-047ea2.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Farpoint</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
@@ -149,6 +155,7 @@
 - Grumium-dee21a.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Grumium</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - GSC-0002-9ccdb0.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0002</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0003-ef8873.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0003</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
+- GSC-0006-c0f05d.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0006</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0007-d78c1d.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0007</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0008-9401d0.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0008</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0009-30c06b.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0009</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
@@ -165,6 +172,7 @@
 - GSC-0024-26a60f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0024</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0025-350d31.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0025</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0026-1fd31e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0026</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
+- GSC-0027-0a9468.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0027</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0028-17304f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0028</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0029-d31fe5.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0029</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0030-2561c3.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0030</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
@@ -205,6 +213,7 @@
 - Highcrest-8980c2.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Highcrest</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - Hollowcrest-eddd80.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Hollowcrest</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
 - Homam-0639b1.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Homam</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
+- Horizon-85fb77.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Horizon</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - HR_8832-3c9e8e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>HR 8832</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Innes_40-fadc48.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Innes 40</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Inquill-b88bba.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Inquill</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
@@ -253,18 +262,22 @@
 - Merak-28eb3e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Merak</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Merope-a6fd4e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Merope</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Miaplacidus-8b4178.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Miaplacidus</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
+- Mile_Mark-591dec.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Mile Mark</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - Millhaven-264464.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Millhaven</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
+- Mimosa-70f570.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Mimosa</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Minkar-6ba0bd.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Minkar</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Mintaka-2d2d65.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Mintaka</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Mira-5b71af.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Mira</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - Mirach-f6ffdc.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Mirach</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Miram-a0c610.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Miram</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Mirfak-477949.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Mirfak</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
+- Misthollow-bf1df9.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Misthollow</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Moonshadow-7388e5.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Moonshadow</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Mothallah-02266a.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Mothallah</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - Muphrid-fb1763.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Muphrid</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Muscida-4fc09f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Muscida</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Naos-99549c.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Naos</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
+- Nashira-cffe61.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Nashira</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Navi-419e50.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Navi</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - Nekkar-36d577.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Nekkar</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Nembus-49fbce.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Nembus</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
@@ -295,6 +308,7 @@
 - Quartzfield-6808db.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Quartzfield</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
 - Ran-41b3f8.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Ran</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fon
 - Rasalgethi-b936ad.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Rasalgethi</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
+- Rasalhague-fdb843.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Rasalhague</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Rastaban-ccd75e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Rastaban</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Ravensbrook-5889a7.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Ravensbrook</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
 - Ravenspire-03f9e8.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Ravenspire</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
@@ -335,6 +349,7 @@
 - Silverbend-582fc2.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Silverbend</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Silvermark-cb0632.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Silvermark</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Silverpine-6b4c7d.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Silverpine</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
+- Sirius-e67d93.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Sirius</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Situla-ca6bf5.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Situla</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Skat-024c9d.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Skat</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - Skyreach-124427.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Skyreach</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
@@ -342,9 +357,11 @@
 - Spica-fbadcf.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Spica</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Spindown-c02fa3.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Spindown</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Springdale-f44976.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Springdale</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
+- Starfall-ab516b.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Starfall</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Stillwater-b2b550.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Stillwater</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Stonecrest-1ae867.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Stonecrest</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Stormwatch-f5ed97.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Stormwatch</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
+- Strobe-1f3cac.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Strobe</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Struve_1321-dfb0b8.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Struve 1321</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
 - Struve_2398-169ef7.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Struve 2398</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
 - Sualocin-f79452.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Sualocin</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
@@ -357,6 +374,7 @@
 - Taiyi-2eec8f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Taiyi</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Talitha-c2cdb4.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Talitha</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Tanglewood-c0bc17.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Tanglewood</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
+- Tania-ff62d0.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Tania</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Tarf-e264bd.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Tarf</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - Tau_Bootis-657567.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Tau Bootis</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Tau_Ceti-e80ebc.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Tau Ceti</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
@@ -369,6 +387,7 @@
 - The_Experiment-4c2d67.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>The Experiment</title><style>*{box-sizing:border-box}body{margin:0;color:
 - The_Levy-3f1559.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>The Levy</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - The_Rampart-3c6457.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>The Rampart</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
+- The_Telescope-ec61ae.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>The Telescope</title><style>*{box-sizing:border-box}body{margin:0;color:#
 - Theemin-6eb088.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Theemin</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Thornfield-10356b.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Thornfield</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Thornhaven-a8ffc6.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Thornhaven</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
@@ -389,6 +408,7 @@
 - Upsilon_Andromedae-33fb12.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Upsilon Andromedae</title><style>*{box-sizing:border-box}body{margin:0;co
 - Valor-c55e09.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Valor</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Vega-bb8efc.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Vega</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
+- Veritate-50e533.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Veritate</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Violethall-bb3632.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Violethall</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c
 - Void_Gate-59578d.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Void Gate</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - Wasat-c0ce28.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Wasat</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
