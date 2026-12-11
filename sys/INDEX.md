@@ -2,7 +2,7 @@
 > What is in the Tools\pod\killboard\site_public\sys folder.
 
 <!-- AUTO LIST BELOW -->
-## Files (408)
+## Files (409)
 - 55_Cancri-4a50d3.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>55 Cancri</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - 61_Cygni-bb8dfa.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>61 Cygni</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - 70_Ophiuchi-ba868e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>70 Ophiuchi</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
@@ -185,6 +185,7 @@
 - GSC-0047-2bb41e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0047</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0048-3c3da9.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0048</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - GSC-0049-5f3bfa.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0049</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
+- GSC-0050-7869ee.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>GSC-0050</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Gudja-f3146f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Gudja</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Hadar-ba947b.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Hadar</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Haedus-671f73.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Haedus</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;

@@ -2,7 +2,7 @@
 > What is in the Tools\pod\killboard\site_public\c folder.
 
 <!-- AUTO LIST BELOW -->
-## Files (19367)
+## Files (19371)
 - 000879643f8e56059852ed87-7cb17f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>000879643f8e56059852ed87</title><style>*{box-sizing:border-box}body{margi
 - 000a779a9d0110d384ff90b3-22dd36.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>000a779a9d0110d384ff90b3</title><style>*{box-sizing:border-box}body{margi
 - 0036fc60a979e51744ff278b-753bdc.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>0036fc60a979e51744ff278b</title><style>*{box-sizing:border-box}body{margi
@@ -4287,6 +4287,7 @@
 - error-009-c996e7.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>error-009</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - error-010-1e4c69.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>error-010</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - erttt-11c1cf.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>erttt</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
+- Escalation_Docket-9c059e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Escalation Docket</title><style>*{box-sizing:border-box}body{margin:0;col
 - Esco-75f77a.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Esco</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - EscortSentinel3-78f1a5.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>EscortSentinel3</title><style>*{box-sizing:border-box}body{margin:0;color
 - Esme_Ravenscar-67a012.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Esme Ravenscar</title><style>*{box-sizing:border-box}body{margin:0;color:
@@ -5163,6 +5164,7 @@
 - Grimzag_Bludnob-3d93f1.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Grimzag Bludnob</title><style>*{box-sizing:border-box}body{margin:0;color
 - Grind-21f8f0.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Grind</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Grind_Ash-9b0cde.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Grind Ash</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
+- Grit-4234ff.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Grit</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fo
 - Grit_Vane-1e24cb.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Grit Vane</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - Grit_Vansen-0a05c9.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Grit Vansen</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
 - Grit_Vaskov-ade262.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Grit Vaskov</title><style>*{box-sizing:border-box}body{margin:0;color:#c8
@@ -8097,6 +8099,7 @@
 - Mamad-a7c033.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Mamad</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Maminai-d6513f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Maminai</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8
 - Mandate-Prime-2705c5.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Mandate-Prime</title><style>*{box-sizing:border-box}body{margin:0;color:#
+- Mandate_Cutter-1f673b.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Mandate Cutter</title><style>*{box-sizing:border-box}body{margin:0;color:
 - Mandogius-cb0a37.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Mandogius</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
 - Manganese_Prospector-9540e9.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Manganese Prospector</title><style>*{box-sizing:border-box}body{margin:0;
 - Mangu-1da9fc.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Mangu</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
@@ -11557,6 +11560,7 @@
 - Odious-120179.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Odious</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;
 - Offboard-bb085f.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Offboard</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - Offensive-3cf525.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Offensive</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8
+- Offset-5-ef258e.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Offset-5</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c
 - ogo-c9fbda.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>ogo</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;fon
 - okano-887c4d.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>okano</title><style>*{box-sizing:border-box}body{margin:0;color:#c8c8c8;f
 - Okosan_the_Dire-824443.html : <!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width,initial-scale=1'><title>Okosan the Dire</title><style>*{box-sizing:border-box}body{margin:0;color
